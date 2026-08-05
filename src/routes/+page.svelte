@@ -156,6 +156,7 @@
               class="cursor-pointer"
               checked={todo.done}
               onchange={() => toggleDone(todo)}
+              aria-label={`Mark "${todo.text}" as ${todo.done ? 'incomplete' : 'complete'}`}
             />
           </div>
         </div>
